@@ -1,0 +1,123 @@
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+#nome {
+    width: 450px;
+    flex-grow: 1;
+    padding: 8px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+}
+
+.form-group-situacao {
+    margin-bottom: 16px;
+    display: inline-block;
+}
+
+#situacao {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    height: 36px;
+    line-height: 1.5;
+}
+
+.form-group-contato{
+    display: flex;
+}
+
+#email {
+    width: 280px;
+    padding: 8px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#telefone {
+    width: 180px;
+    padding: 8px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#endereco {
+    width: 450px;
+    flex-grow: 1;
+    padding: 8px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#descricao {
+    width: 565px;
+    height: 100px;
+    padding: 8px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#cep {
+    width: 100px;
+    padding: 8px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#numero {
+    width: 100px;
+    padding: 8px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.btn-salvar {
+    background-color: #4DAF4A;
+    color: white;
+    padding: 11px 15px;
+    border: 2px solid;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 22px;
+    position: absolute;
+    top: 24px;
+    right: 10px;
+}
+
+.btn-cancelar {
+    background-color: #fff;
+    color: #4DAF4A;
+    padding: 11px 15px;
+    border: 2px solid #4DAF4A;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20.5px;
+    position: absolute;
+    top: 24.5px;
+    right: 195px;
+}
+
+a {
+    text-decoration:none;
+}

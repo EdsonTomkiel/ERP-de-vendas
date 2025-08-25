@@ -1,0 +1,71 @@
+/* reseta margens, paddings e modelo de caixa */
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* estilo do corpo(body) */
+body { 
+    background-color: hsl(168, 57%, 91%);
+    font-family: Comic Sans MS;
+    font-size: 1.2em;
+}
+
+.container { 
+    text-align: center; 
+    margin: 0 auto; 
+    max-width: 800px; 
+    padding: 20px; 
+}
+
+/* Estilos para a imagem do personagem */
+.char-info div img { 
+    margin: 15px auto; 
+    max-width: 100%; 
+    border-radius: 5%; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+}
+
+/* Estilos para os elementos <span> dentro de .char-info */
+.char-info span { 
+    display: block; 
+    margin-bottom: 12px;
+}
+
+/* Define estilos específicos para todos os elementos <span> que não são o último filho */
+.char-info span:not(:last-child) {
+    margin-bottom: 10px;
+}
+
+/* Estilos para o botão */
+button  { 
+    padding: 10px 20px;
+    background: transparent;
+    border: 1px solid #2196f3;
+    border-radius: 11px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    background: white;
+    transition: transform 0.3s; 
+}
+
+/* Estilos para o botão quando pressionado */
+button:active {
+    transform: scale(1.1);
+}
+
+
+/* Media query para telas maiores ou iguais a 768px */
+@media (min-width: 600px) {
+    .char-info div img { 
+        width: 50%; 
+    }
+}
+
+@media (min-width: 768px) {
+    .char-info div img { 
+        width: 40%;
+    }
+}

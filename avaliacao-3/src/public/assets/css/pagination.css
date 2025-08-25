@@ -1,0 +1,30 @@
+#pagination {
+    max-width: 1550px;
+    margin: -19px auto;
+    padding: 20px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pagination li {
+    background: #4DAF4A;
+    color: white;
+    border-radius: 20px;
+    padding: 4px 10px;
+    margin-right: 50px;
+    cursor: pointer;
+}
+
+.pagination li:last-child {
+    margin-right: 0; 
+}
+
+.select {
+    padding: 5px;
+    border-color: #4DAF4A;
+    position: relative;
+    left: -137px;
+    cursor:pointer;
+}

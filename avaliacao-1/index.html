@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.0/css/all.min.css">
+    <img src="img/Rick-and-Morty.png" class="logo">
+    <title>Rick and Morty</title>
+</head>
+
+<body>
+    <div class="container">
+        <main>
+            <section class="chars">
+                <div class="filters">
+                    <input type="text" id="procurar" placeholder="Pesquise pelo nome..." class="filter">
+                    <select name="species" id="species" class="filter">
+                        <option value="" default>Espécie</option>
+                        <option value="animal">Animal</option>
+                        <option value="alien">Alien</option>
+                        <option value="disease">Doença</option>
+                        <option value="unknown">Desconhecido</option>
+                        <option value="human">Humano</option>
+                        <option value="humanoid">Humanoide</option>
+                        <option value="mythological">Mitologico</option>
+                        <option value="poopybutthole">Poopybutthole</option>
+                        <option value="robot">Robo</option>
+                    </select>
+
+                    <select name="gender" id="gender" class="filter">
+                        <option value="">Gênero</option>
+                        <option value="female">Feminino</option>
+                        <option value="male">Masculino</option>
+                        <option value="genderless">Sem Genero</option>
+                        <option value="unknown">Desconhecido</option>
+                    </select>
+
+                    <select name="status" id="status" class="filter">
+                        <option value="">Status</option>
+                        <option value="alive">Vivo</option>
+                        <option value="dead">Morto</option>
+                        <option value="unknown">Desconhecido</option>
+                    </select>
+
+                    <div class="botoes">
+                        <button id="filtrar" class="fas fa-search"> Filtrar</button>
+                    </div>
+
+                </div>
+
+                <div class="chars-container">
+
+                </div>
+
+                <div class="pagination">
+                    <div id="first">&#171;</div>
+                    <div id="prev">&lt;</div>
+                    <div id="actualPage">1</div>
+                    <div id="next">&gt;</div>
+                    <div id="last">&#187;</div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/detalhes.js"></script>
+</body>
+</html>

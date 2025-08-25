@@ -1,0 +1,128 @@
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.tabela-produtos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border: 1px solid #ddd;
+}
+
+.listagem-produtos th {
+    background-color: #f2f2f2;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+  
+.input-container-pedido {
+    display: flex;
+    align-items: center;
+}
+
+.form-group-pedido {
+    margin-bottom: 16px;
+    display: inline-block;
+}
+
+#nomeCliente {
+    width: 500px;
+    flex-grow: 1;
+    padding: 8px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#dataPedido {
+    width: 100px;
+    flex-grow: 1;
+    padding: 8px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.icone-excluir {
+    width: 20px;  
+    height: 20px; 
+    vertical-align: middle;
+    cursor:pointer;
+}
+
+#selectProduto {
+    padding: 8px;
+    width: 150px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.btn-incluir-item {
+    margin-top: 140px;
+    padding: 8px;
+    border: 1px solid #4DAF4A;
+    color: #4DAF4A;
+    background-color: #fff;
+    margin-bottom: 200px;
+    cursor: pointer;
+}
+
+#selecionar-produto {
+    position: relative;
+    top: 138px;
+    
+}
+
+.input-container-pedido-sub {
+    margin-top: 200px;
+    display: flex;
+    text-align: left;
+    position: absolute;
+}
+
+#subTotalPedido {
+    background-color: #f2f2f2;
+}
+
+#totalPedido {
+    background-color: #f2f2f2;
+}
+
+.btn-salvar-pedido {
+    background-color: #4DAF4A;
+    color: white;
+    padding: 11px 15px;
+    border: 2px solid;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 22px;
+    position: absolute;
+    top: 24px;
+    right: 15px;
+}
+
+.btn-cancelar-pedido {
+    background-color: #fff;
+    color: #4DAF4A;
+    padding: 11px 15px;
+    border: 2px solid #4DAF4A;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20.5px;
+    position: absolute;
+    top: 24.5px;
+    right: 195px;
+}
+
+a {
+    text-decoration: none;
+}
+
