@@ -28,6 +28,11 @@
                     <input type="text" id="nome" required>
                 </div>
 
+                <div class="form-group">
+                    <label for="codigo_sku">Código(SKU):</label>
+                    <input type="text" id="codigo_sku">
+                </div>
+
                 <div class="form-group-situacao">
                     <label for="situacao">Situação:</label>
                     <select id="situacao" name="situacao">
